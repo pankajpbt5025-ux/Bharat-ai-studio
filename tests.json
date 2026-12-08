@@ -1,0 +1,147 @@
+[
+  {
+    "name": "Five membership tiers render and save a preferred plan",
+    "viewport": "mobile",
+    "covers": [
+      "Free, Low, Medium, High, Power+ cards",
+      "active plan status",
+      "preferred plan local persistence",
+      "payment-not-connected messaging",
+      "responsive pricing grid"
+    ],
+    "description": "Checks all five plan tiers and prevents false paid activation.",
+    "steps": [
+      "Sign in at mobile width",
+      "Open Plans & Upgrade",
+      "Verify Free is $0, Low is $5, Medium is $10, High is $15, and Power+ is $29 in USD",
+      "Choose Medium",
+      "Verify saved preference and Free active status",
+      "Reload and verify preference remains"
+    ],
+    "expected": "All five exact USD prices render, preference persists locally, Free remains active, and paid checkout limitations are visible."
+  },
+  {
+    "name": "Generate creator assets and use Version 6 creator exports",
+    "viewport": "mobile",
+    "covers": [
+      "AI script and scene image generation",
+      "subtitle drafting and SRT export",
+      "browser voice selection and pitch preview",
+      "scene shot-list builder",
+      "production pack JSON export",
+      "30-day AI content planning",
+      "AI SEO pack generation",
+      "workflow template checklists",
+      "API latency checks",
+      "media manifest export",
+      "downloadable security and health report",
+      "translation and thumbnail export",
+      "clip markers and local video preview"
+    ],
+    "description": "Exercises the existing creator workflow and the ten new Version 6.0 enhancements, including exports and authenticated AI planning.",
+    "steps": [
+      "Generate an AI script and scene image",
+      "Create subtitles and export an SRT file",
+      "Refresh device voices, select an available voice and preview speech",
+      "Build and download the scene shot list",
+      "Generate a 30-day content plan and SEO pack",
+      "Build a Shorts launch workflow checklist",
+      "Run API latency checks",
+      "Export the production pack and cloud media manifest",
+      "Run the health check and download its report",
+      "Translate the script, export a thumbnail and preview a marked local video clip"
+    ],
+    "expected": "The creator tools produce the requested drafts and metadata exports; the 30-day and SEO endpoints return AI text when the AI service is available; no tool claims to render a final MP4 or downloadable TTS audio."
+  },
+  {
+    "name": "Generate a seven-day plan and run the existing three-stage AI workflow",
+    "viewport": "desktop",
+    "covers": [
+      "existing seven-day content planning",
+      "existing multi-agent script generation",
+      "existing scene image generation",
+      "partial failure handling",
+      "cloud library save"
+    ],
+    "description": "Verifies the original multi-agent workflow remains available after the Version 6 update.",
+    "steps": [
+      "Enter a topic",
+      "Generate the existing seven-day plan",
+      "Run the three-agent workflow",
+      "Review script, scene and plan results",
+      "Check the cloud library"
+    ],
+    "expected": "The original seven-day planner and three-agent workflow still work and retain generated image records."
+  },
+  {
+    "name": "Connect YouTube and verify channel upload and analytics controls",
+    "viewport": "desktop",
+    "covers": [
+      "YouTube OAuth",
+      "video upload",
+      "channel analytics"
+    ],
+    "description": "Checks the existing YouTube integration without changing its authorization settings.",
+    "steps": [
+      "Configure OAuth credentials in backend Secrets",
+      "Connect YouTube",
+      "Authorize the requested scopes",
+      "Refresh connection status",
+      "Load channel analytics"
+    ],
+    "expected": "Connection and provider results are shown when valid OAuth credentials and permissions are configured."
+  },
+  {
+    "name": "Validate media, integrations, publishing, Settings Center and role protection",
+    "viewport": "mobile",
+    "covers": [
+      "upload validation",
+      "security center",
+      "secure credentials",
+      "plugin permissions",
+      "publishing approvals",
+      "16 Settings categories including Oracle Database setup guidance",
+      "professional Settings navigation",
+      "owner-scoped cloud settings",
+      "backend-enforced Admin role permissions",
+      "settings validation and error feedback",
+      "preservation of existing app workflows"
+    ],
+    "description": "Checks the existing app's critical security and account workflows remain intact.",
+    "steps": [
+      "Try an oversized upload",
+      "Run the security check",
+      "Review configured integration names",
+      "Create a future scheduled post",
+      "Approve, reject or delete a test post",
+      "Open Settings Center and visit all 16 categories, including Oracle Database setup",
+      "Change Appearance and Video defaults",
+      "Save to Cloud and reload",
+      "Verify settings remain scoped to the same account",
+      "Open Advanced and verify Admin-only controls remain locked for User role"
+    ],
+    "expected": "Existing upload and publishing guardrails remain active, all 16 settings categories, including Oracle setup guidance remain available, cloud preferences persist per account, and Admin-only actions remain server-protected."
+  },
+  {
+    "name": "Schedule one post to multiple social networks",
+    "sanity": true,
+    "viewport": "mobile",
+    "covers": [
+      "Post2All multi-network selection",
+      "select all and clear all platform controls",
+      "one queue record per selected platform",
+      "future schedule validation",
+      "approval queue persistence"
+    ],
+    "description": "Verifies one composer creates separate approval-queue entries for every selected social network without claiming that external publishing occurred.",
+    "steps": [
+      "Open Social Publishing",
+      "Enter a post title and choose a future date and time",
+      "Select YouTube, Instagram and TikTok",
+      "Add the post to the calendar",
+      "Verify three queue entries share the title and schedule but show different platforms",
+      "Refresh the calendar and verify all three entries remain"
+    ],
+    "expected": "Three platform-specific approval entries are saved and remain visible after refresh; no external upload or publishing is reported as completed."
+  }
+]
